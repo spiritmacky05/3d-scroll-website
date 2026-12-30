@@ -23,6 +23,6 @@ To run it on your own computer, start a small web server in this folder, for exa
 
 ## Rights
 
-Three.js is used under the MIT License. See `THREE-LICENSE.txt`. The Outfit font is used under the SIL Open Font License. The design, characters, pictures and names are not free to reuse.
+Three.js is used under the MIT License. See `third-party/threejs.txt`. The Outfit font is used under the SIL Open Font License. The design, characters, pictures and names are not free to reuse.
 
 Made by Joe Mc Lien Florin.
